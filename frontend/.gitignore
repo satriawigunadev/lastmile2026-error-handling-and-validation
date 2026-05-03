@@ -1,0 +1,7 @@
+# Ignore all node_modules and dependencies
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+.idea/
